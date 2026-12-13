@@ -1,4 +1,7 @@
-export function waLink(message: string, phone?:
+export function waLink(
+  message: string, 
+  phone?: string
+) {  
   const number = (phone ?? "").replace(/\D/g, "
   const query = `text=${encodeURIComponent(mess
   return number
