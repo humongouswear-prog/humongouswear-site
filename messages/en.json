@@ -1,0 +1,872 @@
+{
+  "meta": {
+    "siteName": "Humongous",
+    "defaultTitle": "Humongous | Workout wear made in Jordan",
+    "description": "Workout wear made in Jordan. Small steps, bigger goals. Worldwide shipping, with cash on delivery or CliQ in Jordan."
+  },
+  "brand": {
+    "slogan": "Small steps, bigger goals.",
+    "madeIn": "Made in Jordan",
+    "logoLabel": "Humongous, home"
+  },
+  "a11y": {
+    "skipToContent": "Skip to content"
+  },
+  "nav": {
+    "primary": "Main",
+    "shop": "Shop",
+    "shopAll": "All products",
+    "about": "About",
+    "contact": "Contact",
+    "bag": "Bag",
+    "bagWithCount": "Bag, {count, plural, =0 {empty} one {# item} other {# items}}",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "close": "Close",
+    "language": "Language",
+    "switchTo": "عربي",
+    "switchToLabel": "View this page in Arabic",
+    "home": "Home"
+  },
+  "categories": {
+    "tops": "Tops",
+    "bottoms": "Bottoms",
+    "accessories": "Accessories"
+  },
+  "announcement": {
+    "delivery": "Worldwide shipping. Delivery in Jordan from {amman}"
+  },
+  "localeSuggest": {
+    "text": "هذا الموقع متوفر بالعربية.",
+    "action": "تصفّح بالعربية",
+    "dismiss": "Keep English"
+  },
+  "footer": {
+    "shopHeading": "Shop",
+    "helpHeading": "Help",
+    "brandHeading": "Humongous",
+    "followHeading": "Find us",
+    "sizeGuide": "Size guide",
+    "delivery": "Delivery & exchanges",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "instagram": "Instagram",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "copyright": "© {year} Humongous. All rights reserved."
+  },
+  "whatsapp": {
+    "fab": "Message us on WhatsApp",
+    "general": "Hi Humongous! I have a question. {url}",
+    "contact": "Hi Humongous! I have a question."
+  },
+  "notFound": {
+    "title": "This page went under.",
+    "body": "The link may be old, or the page moved. The shop is still right here.",
+    "cta": "Back to the shop",
+    "home": "Go to the homepage"
+  },
+  "home": {
+    "hero": {
+      "cta": "Shop the drop",
+      "photoPlaceholder": "Placeholder: athlete in the black tank, natural light"
+    },
+    "drop": {
+      "title": "The first drop: the muscle tank",
+      "body": "One cut, four colours. Drop armholes, crew neck, and a fabric that moves with you."
+    },
+    "story": {
+      "title": "Most of the work is unseen.",
+      "body": "Humongous started with a simple idea: big goals are built from small, repeated steps. Like the hippo that shows only its eyes above the water, most of the work happens where no one sees it. We make workout wear in Jordan for people who keep showing up.",
+      "madeIn": "Cut and sewn in Jordan.",
+      "cta": "Read our story",
+      "photoPlaceholder": "Placeholder: lifestyle photo, training in the tank"
+    },
+    "instagram": {
+      "body": "Training days, new drops, and the people wearing them.",
+      "follow": "Follow",
+      "postLabel": "Open this post on Instagram",
+      "placeholderNote": "Placeholder posts until the owner adds real ones."
+    },
+    "ordering": {
+      "title": "How ordering works",
+      "codTitle": "Cash on delivery",
+      "codBody": "Pay the driver when your order arrives.",
+      "cliqTitle": "CliQ",
+      "cliqBody": "Send the total to our alias {alias} from your bank app. We confirm it and ship.",
+      "deliveryTitle": "Worldwide shipping",
+      "deliveryBody": "Delivery in Amman for {amman} and to the other 11 governorates for {fee}, usually in {eta}. Outside Jordan, order on WhatsApp and we’ll quote shipping.",
+      "waTitle": "Order on WhatsApp",
+      "waBody": "Prefer to chat? Tell us what you want and we take it from there.",
+      "waCta": "Order on WhatsApp",
+      "waMessage": "Hi Humongous! I would like to order."
+    }
+  },
+  "product": {
+    "photoPlaceholder": "Placeholder photo",
+    "soldOut": "Sold out",
+    "colorsAvailable": "Available in {count} colours",
+    "onlyLeft": "Only {count} left",
+    "colour": "Colour",
+    "colourValue": "Colour: {name}",
+    "size": "Size",
+    "sizeGuide": "Size guide",
+    "quantity": "Quantity",
+    "decrease": "Decrease quantity",
+    "increase": "Increase quantity",
+    "addToBag": "Add to bag",
+    "added": "Added",
+    "orderWhatsApp": "Order on WhatsApp",
+    "chooseSize": "Choose a size to add this to your bag.",
+    "chooseSizeWa": "Choose a size to order on WhatsApp.",
+    "sizeSoldOut": "{size}, sold out",
+    "waOrder": "Hi Humongous! I’d like to order: {product} – {color} – Size {size} – Qty {qty} ({price}). {url}",
+    "detailsFabric": "Details & fabric",
+    "fit": "Fit",
+    "care": "Care",
+    "deliveryPayment": "Delivery & payment",
+    "deliveryText": "Worldwide shipping. In Jordan, delivery is {amman} in Amman and {fee} to the other governorates, usually in {eta}, and you pay cash on delivery or by CliQ. Outside Jordan, order on WhatsApp and we’ll quote shipping and payment.",
+    "madeIn": "Made in Jordan",
+    "gallery": "Photos of {name} in {color}",
+    "photoOf": "Photo {n} of {total}",
+    "zoom": "Enlarge photo {n}",
+    "closeZoom": "Close photo",
+    "views": {
+      "front": "front",
+      "back": "back",
+      "detail": "fabric detail",
+      "onBody": "on body"
+    },
+    "placeholderView": "Placeholder photo: {view}",
+    "pairsWell": "Pairs well with",
+    "metaTitle": "{name}, {color}",
+    "maxInBag": "All {count} available are already in your bag.",
+    "backPrint": "On the back: “<print></print>”"
+  },
+  "shop": {
+    "title": "Shop",
+    "metaDescription": "Workout wear made in Jordan. Worldwide shipping, with cash on delivery or CliQ in Jordan.",
+    "all": "All",
+    "filters": "Filters",
+    "colour": "Colour",
+    "size": "Size",
+    "sort": "Sort",
+    "sortFeatured": "Featured",
+    "sortPriceAsc": "Price, low to high",
+    "sortPriceDesc": "Price, high to low",
+    "count": "{count, plural, one {# item} other {# items}}",
+    "empty": "Nothing matches these filters yet.",
+    "clear": "Clear filters",
+    "categories": "Categories"
+  },
+  "sizeGuide": {
+    "title": "Size guide",
+    "intro": "Measurements are of the garment laid flat, in centimetres.",
+    "size": "Size",
+    "chest": "Chest (pit to pit)",
+    "length": "Length",
+    "shoulder": "Shoulder",
+    "tbc": "Coming soon",
+    "howTo": "How to measure",
+    "howChest": "Chest: lay the tank flat and measure straight across, armpit to armpit.",
+    "howLength": "Length: from the highest point of the shoulder down to the hem.",
+    "ask": "Not sure? Ask us on WhatsApp",
+    "askMessage": "Hi Humongous! Can you help me choose a size for the {product}?",
+    "noGuide": "Measurements for this piece are coming soon.",
+    "metaDescription": "Measurements for every Humongous piece, in centimetres."
+  },
+  "bag": {
+    "title": "Your bag",
+    "empty": "Your bag is empty. The first drop is waiting.",
+    "shop": "Shop the drop",
+    "remove": "Remove",
+    "removeItem": "Remove {item} from your bag",
+    "subtotal": "Subtotal",
+    "delivery": "Delivery",
+    "total": "Total",
+    "checkout": "Checkout",
+    "sendWhatsApp": "Send bag on WhatsApp",
+    "viewBag": "View bag",
+    "loading": "Checking stock…",
+    "adjusted": "We updated your bag to match what’s in stock.",
+    "soldOutLine": "Sold out",
+    "maxReached": "That’s all we have in this size.",
+    "lineMeta": "{color}, size {size}",
+    "waIntro": "Hi Humongous! I’d like to order:",
+    "waLine": "- {product} – {color} – Size {size} – Qty {qty} ({price})",
+    "waSubtotal": "Subtotal: {subtotal}",
+    "metaTitle": "Bag",
+    "waIntroAbroad": "Hi Humongous! I’d like to order, shipping outside Jordan to (city, country):",
+    "deliveryByArea": "{amman} in Amman, {fee} elsewhere in Jordan"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "metaTitle": "Checkout",
+    "contact": "Contact",
+    "name": "Full name",
+    "phone": "Mobile number",
+    "phoneHint": "Jordanian mobile, like 079 123 4567",
+    "email": "Email (optional)",
+    "emailHint": "For a copy of your order",
+    "delivery": "Delivery",
+    "governorate": "Governorate",
+    "chooseGovernorate": "Choose a governorate",
+    "area": "Area or neighbourhood",
+    "address": "Street and building",
+    "addressHint": "Street name, building number, floor",
+    "notes": "Notes for the driver (optional)",
+    "notesHint": "Nearest landmark helps the driver",
+    "payment": "Payment",
+    "cod": "Cash on delivery",
+    "codBody": "We confirm your order on WhatsApp, then you pay the driver when it arrives.",
+    "cliq": "CliQ",
+    "cliqBody": "Send the total from your bank app before we ship.",
+    "cliqAlias": "CliQ alias",
+    "copyAlias": "Copy CliQ alias",
+    "copied": "Copied",
+    "cliqAmount": "Amount to send",
+    "cliqReference": "Transaction reference (optional)",
+    "cliqProof": "Confirmation screenshot (optional)",
+    "cliqProofHint": "PNG or JPG, up to 5 MB",
+    "summary": "Order summary",
+    "placeOrder": "Place order",
+    "placing": "Placing order…",
+    "legal": "By placing your order you agree to our <link>terms</link>.",
+    "emptyBag": "Your bag is empty. The first drop is waiting.",
+    "governorates": {
+      "Amman": "Amman",
+      "Irbid": "Irbid",
+      "Zarqa": "Zarqa",
+      "Balqa": "Balqa",
+      "Mafraq": "Mafraq",
+      "Jerash": "Jerash",
+      "Ajloun": "Ajloun",
+      "Madaba": "Madaba",
+      "Karak": "Karak",
+      "Tafilah": "Tafilah",
+      "Maan": "Ma’an",
+      "Aqaba": "Aqaba"
+    },
+    "errors": {
+      "name": "Enter your full name.",
+      "phone": "Enter a Jordanian mobile number, like 079 123 4567.",
+      "email": "Enter a valid email, or leave it empty.",
+      "governorate": "Choose your governorate.",
+      "area": "Enter your area or neighbourhood.",
+      "address": "Enter your street and building.",
+      "notes": "Keep notes under 300 characters.",
+      "payment": "Choose how you’d like to pay.",
+      "cliqReference": "Keep the reference under 60 characters.",
+      "cliqProof": "Upload a PNG or JPG under 5 MB.",
+      "bag": "Your bag is empty. Add something before placing an order.",
+      "soldOut": "{item} just sold out. We updated your bag; review it and place your order again.",
+      "soldOutGeneric": "One of your items just sold out. Review your bag and try again.",
+      "rateLimited": "Too many attempts. Wait a few minutes, or order on WhatsApp.",
+      "generic": "We couldn’t place your order. Try again, or order on WhatsApp.",
+      "summary": "Check the highlighted fields.",
+      "notEnough": "Only {count} left of {item}. We updated your bag; review it and place your order again."
+    },
+    "cliqStep1": "Open your bank app and choose CliQ.",
+    "cliqStep2": "Send {total} to the alias {alias}.",
+    "cliqStep3": "Add the transaction reference below, or upload the confirmation screenshot. Both are optional; we confirm every payment ourselves.",
+    "placeOrderTotal": "Place order, {total}",
+    "abroad": "Shipping outside Jordan? <link>Send your order on WhatsApp</link> and we’ll quote shipping. This form is for delivery in Jordan.",
+    "chooseForTotal": "Choose your governorate to see delivery and the total.",
+    "theTotal": "the total"
+  },
+  "order": {
+    "metaTitle": "Order {number}",
+    "placed": "Order placed",
+    "thanks": "Thank you, {name}. We’ll be in touch on WhatsApp.",
+    "number": "Order number",
+    "eta": "Expected delivery: {eta}.",
+    "codNote": "We’ll message you on WhatsApp to confirm your order. Then pay the driver {total} in cash when it arrives.",
+    "cliqTitle": "Complete your CliQ payment",
+    "cliqNote": "Send {total} to the alias {alias}. We ship as soon as we confirm it.",
+    "cliqReceived": "Payment received. Thank you.",
+    "deliverTo": "Delivering to",
+    "items": "Items",
+    "message": "Message us about this order",
+    "follow": "Follow",
+    "waMessage": "Hi Humongous! About my order {number}:",
+    "keepShopping": "Keep shopping"
+  },
+  "admin": {
+    "title": "Humongous admin",
+    "nav": {
+      "today": "Today",
+      "orders": "Orders",
+      "products": "Products",
+      "inventory": "Stock",
+      "more": "More",
+      "categories": "Categories",
+      "homepage": "Homepage",
+      "instagram": "Instagram posts",
+      "settings": "Settings",
+      "viewSite": "View the shop",
+      "signOut": "Sign out",
+      "language": "العربية",
+      "messages": "Messages",
+      "review": "Wording review"
+    },
+    "login": {
+      "title": "Sign in",
+      "body": "Enter your admin email and we’ll send you a sign-in link.",
+      "email": "Email",
+      "send": "Send sign-in link",
+      "sending": "Sending…",
+      "sent": "If that email is on the admin list, a sign-in link is on its way. Open it on this device.",
+      "invalid": "Enter a valid email.",
+      "failed": "We couldn’t send the link. Try again in a minute.",
+      "devTitle": "Development sign-in",
+      "devBody": "Supabase isn’t connected yet, so on this computer you can sign in without email. This button disappears once the site is live.",
+      "devButton": "Sign in",
+      "noAdmins": "No admin emails are set up yet.",
+      "linkFailed": "That sign-in link has expired or was already used. Send a new one."
+    },
+    "today": {
+      "title": "Today",
+      "revenue": "Revenue today",
+      "ordersToday": "{count, plural, =0 {No orders yet today} one {# order today} other {# orders today}}",
+      "newOrders": "New orders",
+      "newEmpty": "No new orders. Everything is confirmed.",
+      "cliq": "CliQ payments to check",
+      "cliqEmpty": "No CliQ payments waiting.",
+      "lowStock": "Low stock",
+      "lowStockHint": "3 or fewer left",
+      "lowEmpty": "Nothing is running low.",
+      "left": "{count} left",
+      "soldOut": "Sold out",
+      "viewAll": "View all orders",
+      "restock": "Update stock",
+      "messages": "{count, plural, one {# message to answer} other {# messages to answer}}"
+    },
+    "status": {
+      "new": "New",
+      "confirmed": "Confirmed",
+      "out_for_delivery": "Out for delivery",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    },
+    "payment": {
+      "cod": "Cash on delivery",
+      "cliq": "CliQ",
+      "unpaid": "Not paid",
+      "awaiting_verification": "Check CliQ payment",
+      "paid": "Paid"
+    },
+    "orders": {
+      "title": "Orders",
+      "all": "All",
+      "search": "Search by order number or phone",
+      "searchButton": "Search",
+      "empty": "No orders match.",
+      "clear": "Clear search",
+      "items": "{count, plural, one {# item} other {# items}}"
+    },
+    "order": {
+      "back": "All orders",
+      "placed": "Placed {date}",
+      "customer": "Customer",
+      "delivery": "Delivery",
+      "notes": "Driver notes",
+      "items": "Items",
+      "subtotal": "Subtotal",
+      "deliveryFee": "Delivery",
+      "total": "Total",
+      "collect": "Collect in cash",
+      "payment": "Payment",
+      "reference": "Reference: {ref}",
+      "noReference": "No reference given.",
+      "proof": "Payment screenshot",
+      "noProof": "No screenshot uploaded.",
+      "markPaid": "Mark CliQ payment received",
+      "markedPaid": "CliQ payment marked as received.",
+      "whatsapp": "WhatsApp customer",
+      "call": "Call",
+      "slip": "Print packing slip",
+      "progress": "Status",
+      "moveTo": "Mark as {status}",
+      "cancel": "Cancel order",
+      "cancelConfirm": "Cancel order {number}? Its items go back into stock. This can’t be undone.",
+      "cancelKeep": "Keep order",
+      "note": "Note (optional)",
+      "cliqBlocked": "This CliQ payment isn’t confirmed yet. Mark it received first, or add a note to send it out anyway.",
+      "override": "Send out anyway",
+      "overrideNote": "Why are you sending it before payment?",
+      "overrideNeedsNote": "Add a note to explain why.",
+      "history": "History",
+      "updated": "Order updated.",
+      "cannotChange": "This order is {status} and can’t change any more."
+    },
+    "slip": {
+      "title": "Packing slip",
+      "print": "Print",
+      "collect": "Collect {amount} in cash",
+      "paid": "Paid by CliQ",
+      "unpaid": "CliQ: not yet confirmed",
+      "items": "Items",
+      "notes": "Notes"
+    },
+    "products": {
+      "title": "Products",
+      "new": "New product",
+      "empty": "No products yet.",
+      "active": "On sale",
+      "hidden": "Hidden",
+      "featured": "Featured",
+      "stock": "{count} in stock",
+      "colours": "{count, plural, one {# colour} other {# colours}}"
+    },
+    "product": {
+      "back": "All products",
+      "newTitle": "New product",
+      "basics": "Basics",
+      "english": "English",
+      "arabic": "Arabic",
+      "name": "Name",
+      "description": "Description",
+      "details": "Details and fabric",
+      "fit": "Fit",
+      "care": "Care",
+      "seoTitle": "Search title (optional)",
+      "seoDescription": "Search description (optional)",
+      "slug": "Web address",
+      "slugHint": "Lowercase letters, numbers and dashes. Changing it breaks old links.",
+      "category": "Category",
+      "price": "Price (JOD)",
+      "compareAt": "Was price (JOD, optional)",
+      "sizeGuide": "Size guide",
+      "noGuide": "No size guide",
+      "sort": "Order in shop",
+      "isActive": "On sale (visible in the shop)",
+      "isFeatured": "Featured",
+      "save": "Save product",
+      "create": "Create product",
+      "saving": "Saving…",
+      "saved": "Saved.",
+      "colours": "Colours",
+      "coloursHint": "Each colour gets sizes S, M and L automatically. Set stock on the Stock page.",
+      "colourName": "Colour name",
+      "hex": "Colour",
+      "addColour": "Add colour",
+      "saveColour": "Save colour",
+      "deleteColour": "Delete colour",
+      "deleteColourConfirm": "Delete {name}? Its photos and sizes are removed too. Colours with orders can only be hidden by setting their stock to 0.",
+      "photos": "Photos",
+      "photosHint": "Portrait 4:5, at least 2000px tall. The first photo is the main one. Drag to reorder, or use the arrows.",
+      "upload": "Add photos",
+      "uploading": "Uploading…",
+      "moveUp": "Move earlier",
+      "moveDown": "Move later",
+      "remove": "Remove photo",
+      "removeConfirm": "Remove this photo?",
+      "alt": "Photo description (for screen readers)",
+      "noPhotos": "No photos yet. The shop shows a labelled placeholder.",
+      "deleteProduct": "Delete product",
+      "deleteProductConfirm": "Delete {name} for good? Products with orders can’t be deleted; hide them instead.",
+      "hasOrders": "This product has orders, so it can’t be deleted. Untick “On sale” to hide it.",
+      "colourHasOrders": "This colour has orders, so it can’t be deleted. Set its stock to 0 instead.",
+      "backPrint": "Words printed on the back (optional)",
+      "backPrintHint": "Exactly as printed. Shown under the colour picker on the product page."
+    },
+    "inventory": {
+      "title": "Stock",
+      "hint": "Change a number, pick a reason and save. Every change is logged.",
+      "export": "Download CSV",
+      "reason": "Reason",
+      "reasons": {
+        "restock": "Restock",
+        "damage": "Damaged",
+        "correction": "Correction",
+        "order": "Order",
+        "cancel": "Cancelled order"
+      },
+      "save": "Save",
+      "saved": "Stock saved.",
+      "noChange": "Nothing changed.",
+      "total": "Total",
+      "recent": "Recent changes",
+      "noMoves": "No stock changes yet."
+    },
+    "categories": {
+      "title": "Categories",
+      "hint": "A category shows in the shop only when it’s on and has at least one product on sale.",
+      "add": "Add category",
+      "isActive": "On",
+      "save": "Save",
+      "saved": "Saved."
+    },
+    "homepage": {
+      "title": "Homepage",
+      "hero": "Main photo",
+      "heroHint": "Landscape, at least 2400px wide. The hippo and wordmark sit on top, so keep the lower right fairly calm.",
+      "story": "Design photo",
+      "storyHint": "Portrait 4:5.",
+      "replace": "Replace photo",
+      "removePhoto": "Remove photo",
+      "featured": "Featured product",
+      "featuredHint": "Shown in the “First drop” row.",
+      "save": "Save",
+      "saved": "Homepage saved.",
+      "none": "No photo yet. The homepage shows a labelled placeholder."
+    },
+    "instagram": {
+      "title": "Instagram posts",
+      "hint": "Until the Instagram feed is connected, the homepage shows the posts you add here (up to 9).",
+      "permalink": "Post link",
+      "permalinkHint": "Copy the link from the post in Instagram, like https://www.instagram.com/p/…",
+      "image": "Image",
+      "caption": "Caption (optional)",
+      "add": "Add post",
+      "remove": "Remove",
+      "removeConfirm": "Remove this post from the homepage?",
+      "empty": "No posts yet. The homepage shows six placeholders.",
+      "full": "You have 9 posts, the most the homepage shows. Remove one to add another.",
+      "added": "Post added.",
+      "apiOn": "The live Instagram feed is on: the site shows your latest posts automatically. The posts below are used only if Instagram can’t be reached."
+    },
+    "settings": {
+      "title": "Settings",
+      "contact": "Contact and payment",
+      "whatsapp": "WhatsApp number",
+      "whatsappHint": "International format without +, like 962797233886.",
+      "cliqAlias": "CliQ alias",
+      "delivery": "Delivery",
+      "fee": "Delivery fee, other governorates (JOD)",
+      "etaEn": "Delivery time (English)",
+      "etaAr": "Delivery time (Arabic)",
+      "announcement": "Announcement bar",
+      "announcementOn": "Show the announcement bar",
+      "announcementEn": "Text (English, optional)",
+      "announcementAr": "Text (Arabic, optional)",
+      "announcementHint": "Leave empty to show the delivery fee line.",
+      "save": "Save settings",
+      "saved": "Settings saved.",
+      "feeAmman": "Delivery fee in Amman (JOD)"
+    },
+    "errors": {
+      "generic": "Something went wrong. Try again.",
+      "required": "Fill this in.",
+      "slug": "Use lowercase letters, numbers and dashes.",
+      "slugTaken": "Another product already uses this web address.",
+      "price": "Enter a price, like 30 or 27.5.",
+      "hex": "Pick a colour.",
+      "whatsapp": "Enter the number like 962797233886.",
+      "url": "Paste a link that starts with https://www.instagram.com/",
+      "image": "Choose a PNG, JPG, WebP or HEIC image under 10 MB.",
+      "stock": "Stock must be 0 or more."
+    },
+    "common": {
+      "cancel": "Cancel",
+      "confirm": "Confirm",
+      "delete": "Delete",
+      "saving": "Saving…",
+      "yes": "Yes",
+      "back": "Back"
+    },
+    "messages": {
+      "title": "Messages",
+      "intro": "Messages from the contact form. Each one is also emailed to you.",
+      "empty": "No messages yet.",
+      "open": "To answer",
+      "handled": "Answered",
+      "markHandled": "Mark answered",
+      "markOpen": "Move back to answer",
+      "replyWhatsApp": "Reply on WhatsApp",
+      "replyEmail": "Reply by email",
+      "replyText": "Hi {name}, thanks for your message to Humongous.",
+      "saved": "Message updated."
+    },
+    "review": {
+      "title": "Wording review",
+      "intro": "Every Arabic line on the site, beside its English. Tick Approve when a line is right. If you’d say it differently, write your wording under it and we’ll update the site.",
+      "placeholders": "Words in '{curly brackets}' are filled in by the site, like a price or a name. Leave them as they are.",
+      "progress": "{done} of {total} approved",
+      "show": "Show",
+      "filters": {
+        "todo": "To review",
+        "approved": "Approved",
+        "notes": "With your wording",
+        "all": "All"
+      },
+      "search": "Search English or Arabic",
+      "approve": "Approve",
+      "changed": "The wording changed since you approved it. Check it again.",
+      "suggest": "Suggest different wording",
+      "note": "Your wording",
+      "saveNote": "Save wording",
+      "saved": "Saved",
+      "failed": "Couldn’t save. Check your connection and try again.",
+      "empty": "No lines match.",
+      "allDone": "Everything is approved.",
+      "sections": {
+        "meta": "Search results and browser tab",
+        "brand": "Brand",
+        "a11y": "Screen readers",
+        "nav": "Menu",
+        "categories": "Categories",
+        "announcement": "Announcement bar",
+        "localeSuggest": "Language suggestion",
+        "footer": "Footer",
+        "whatsapp": "WhatsApp messages from shoppers",
+        "notFound": "Page not found",
+        "home": "Homepage",
+        "product": "Product page",
+        "shop": "Shop",
+        "sizeGuide": "Size guide",
+        "bag": "Bag",
+        "checkout": "Checkout",
+        "order": "Order confirmation",
+        "customerMessages": "Your WhatsApp messages to customers",
+        "about": "About",
+        "contact": "Contact",
+        "legal": "Delivery, privacy and terms",
+        "error": "Error page",
+        "admin": "Admin panel"
+      }
+    }
+  },
+  "customerMessages": {
+    "confirmed": "Hi {name}, your Humongous order {number} is confirmed and will arrive within {eta}.",
+    "outForDelivery": "Hi {name}, your Humongous order {number} is on its way today.",
+    "cliqReceived": "Hi {name}, we received your CliQ payment for order {number}. Thank you!"
+  },
+  "about": {
+    "metaTitle": "About",
+    "metaDescription": "Humongous makes workout wear in Jordan for people who keep showing up. Small steps, bigger goals.",
+    "title": "Built for the days you show up anyway.",
+    "story": "Humongous started with a simple idea: big goals are built from small, repeated steps. Like the hippo that shows only its eyes above the water, most of the work is unseen. We make workout wear in Jordan for people who keep showing up.",
+    "photoPlaceholder": "Placeholder: the people behind Humongous, or training in the tank",
+    "hippoTitle": "Why a hippo",
+    "hippoBody": "Humongous is more than a name, it is a mindset. Inspired by the hippo: strong, grounded, and calm in its power. Whatever stands in your way, you are bigger than the obstacle. Small steps, bigger goals.",
+    "sloganTitle": "Small steps, bigger goals.",
+    "sloganBody": "Nobody sees the early mornings, the extra set, or the day you trained when you didn’t feel like it. That is the part under the water. Our logo is a reminder that it counts.",
+    "valuesTitle": "What we hold to",
+    "values": {
+      "training": {
+        "title": "Made for training",
+        "body": "Cuts that move with you, so you think about the next set and not your shirt."
+      },
+      "jordan": {
+        "title": "Made in Jordan",
+        "body": "Every piece is cut and sewn in Jordan, and shipped worldwide."
+      },
+      "honest": {
+        "title": "Straight answers",
+        "body": "What you see in stock is what we have. No countdowns, no pressure. Ask us anything on WhatsApp and a real person replies."
+      }
+    },
+    "shop": "Shop the drop"
+  },
+  "contact": {
+    "metaTitle": "Contact",
+    "metaDescription": "Reach Humongous on WhatsApp, Instagram or email, or send us a message. Answers about delivery, payment, exchanges and sizing.",
+    "title": "Talk to us",
+    "lead": "WhatsApp is the quickest way to reach us. A real person replies.",
+    "whatsapp": "Message us on WhatsApp",
+    "instagram": "Send a DM on Instagram",
+    "email": "Email",
+    "form": {
+      "title": "Send a message",
+      "body": "We reply on WhatsApp or by email, whichever you give us.",
+      "name": "Your name",
+      "contact": "Phone or email",
+      "contactHint": "So we can reply. A Jordanian mobile, like 079 123 4567, or an email address.",
+      "message": "Message",
+      "send": "Send message",
+      "sending": "Sending…",
+      "sentTitle": "Message sent.",
+      "sentBody": "Thanks for writing. We’ll reply on the number or email you gave us.",
+      "errors": {
+        "name": "Enter your name.",
+        "contact": "Enter a Jordanian mobile number, like 079 123 4567, or an email address.",
+        "message": "Write a short message so we know how to help.",
+        "messageLong": "Keep your message under 2000 characters.",
+        "rateLimited": "Too many messages from this connection. Try again in a few minutes, or message us on WhatsApp.",
+        "generic": "Your message didn’t send. Try again, or message us on WhatsApp."
+      }
+    },
+    "faqTitle": "Questions",
+    "faq": {
+      "delivery": {
+        "q": "Do you ship outside Jordan?",
+        "a": "Yes, we ship worldwide. In Jordan, we deliver to every governorate within {eta}, for {amman} in Amman and {fee} elsewhere. Outside Jordan, message us on WhatsApp with what you’d like and where you are, and we’ll quote shipping and delivery time."
+      },
+      "cod": {
+        "q": "How does cash on delivery work?",
+        "a": "Place your order and we’ll message you on WhatsApp to confirm it before we send it. Pay the driver in cash when it arrives."
+      },
+      "cliq": {
+        "q": "How do I pay with CliQ?",
+        "a": "Choose CliQ at checkout and send the total to our alias {alias} from your bank app. Add the reference or a screenshot, and we send your order as soon as we see the payment."
+      },
+      "exchanges": {
+        "q": "Can I exchange for a different size?",
+        "a": "Yes, within 24 hours of delivery, as long as it is unworn and in its original condition. Message us on WhatsApp with your order number. We don’t offer refunds. <link>Delivery and exchanges</link>"
+      },
+      "sizing": {
+        "q": "Which size should I choose?",
+        "a": "Compare your measurements with our <link>size guide</link>. Between two sizes? Message us and we’ll help you choose."
+      }
+    }
+  },
+  "legal": {
+    "updated": "Last updated {date}",
+    "related": "Related",
+    "delivery": {
+      "title": "Delivery and exchanges",
+      "metaDescription": "Worldwide shipping. Delivery in Amman for {amman} and across Jordan for {fee}, in {eta}. Size exchanges within 24 hours of delivery.",
+      "sections": [
+        {
+          "title": "Delivery",
+          "body": [
+            "We ship worldwide.",
+            "In Jordan, we deliver to all 12 governorates. Delivery is {amman} in Amman and {fee} to the other governorates, and your order arrives within {eta}.",
+            "Outside Jordan, order on WhatsApp: tell us what you’d like and where you are, and we’ll quote shipping, delivery time and payment before anything is sent."
+          ]
+        },
+        {
+          "title": "Before we send your order",
+          "body": [
+            "Cash on delivery: we message you on WhatsApp to confirm your order and address before it leaves us.",
+            "CliQ: we send your order as soon as we see your payment to {alias}."
+          ]
+        },
+        {
+          "title": "Paying",
+          "body": [
+            "Cash on delivery: pay the driver when your order arrives. Having the exact amount ready helps.",
+            "CliQ: send the total to the alias {alias} from your bank app. Add the reference or a screenshot at checkout."
+          ]
+        },
+        {
+          "title": "Exchanges",
+          "body": [
+            "You can exchange an item for a different size within 24 hours of delivery.",
+            "It needs to be unworn and in its original condition.",
+            "Message us on WhatsApp with your order number and what you’d like instead, and we’ll arrange the swap.",
+            "Exchanges depend on stock. If what you want has sold out, we’ll tell you what we have."
+          ]
+        },
+        {
+          "title": "No refunds",
+          "body": [
+            "We don’t offer refunds, only size exchanges."
+          ]
+        },
+        {
+          "title": "Something wrong with your order",
+          "body": [
+            "If an item arrives damaged or faulty, or it isn’t what you ordered, message us within 24 hours of delivery with a photo and we’ll put it right."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy",
+      "metaDescription": "What Humongous collects when you order or message us, why, and how to have it deleted.",
+      "sections": [
+        {
+          "title": "What we collect",
+          "body": [
+            "When you order: your name, mobile number and delivery address, and your email if you give it. If you pay with CliQ, the reference and any screenshot you upload.",
+            "When you use the contact form: your name, your phone number or email, and your message."
+          ]
+        },
+        {
+          "title": "Why we use it",
+          "body": [
+            "Only to deliver your order, confirm your payment, contact you about your order and answer your messages.",
+            "We don’t sell your information, and we don’t send you marketing messages."
+          ]
+        },
+        {
+          "title": "Who sees it",
+          "body": [
+            "The Humongous team, and the driver who delivers your order.",
+            "Our website runs on service providers that store data for us: Vercel (hosting), Supabase (database and files) and Resend (order emails to the Humongous team)."
+          ]
+        },
+        {
+          "title": "On your device",
+          "body": [
+            "Your bag is saved in your browser so it’s still there when you come back. A cookie remembers your language.",
+            "We don’t use advertising or tracking cookies. If that changes, we’ll update this page first."
+          ]
+        },
+        {
+          "title": "How long we keep it",
+          "body": [
+            "We keep order records for as long as we need them for exchanges and our accounts. Payment screenshots are used only to confirm your payment."
+          ]
+        },
+        {
+          "title": "Your choices",
+          "body": [
+            "You can ask to see, correct or delete your information at any time. Message us on WhatsApp at {whatsapp} or email {email}."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms",
+      "metaDescription": "The terms that apply when you order from Humongous: orders, prices, payment, delivery and exchanges.",
+      "sections": [
+        {
+          "title": "About these terms",
+          "body": [
+            "These terms apply when you order from the Humongous website. Humongous is a workout wear brand based in Jordan."
+          ]
+        },
+        {
+          "title": "Orders",
+          "body": [
+            "We hold the items for you as soon as you place your order.",
+            "Cash orders are confirmed with you on WhatsApp before we send them. If we can’t reach you, we may cancel the order after trying to contact you.",
+            "CliQ orders are sent once we see your payment."
+          ]
+        },
+        {
+          "title": "Prices and payment",
+          "body": [
+            "Prices are in Jordanian dinars. Delivery in Jordan is {amman} in Amman and {fee} to the other governorates, shown before you place your order. Shipping outside Jordan is quoted on WhatsApp.",
+            "You can pay cash on delivery or by CliQ to the alias {alias}."
+          ]
+        },
+        {
+          "title": "Delivery",
+          "body": [
+            "We ship worldwide. In Jordan, orders usually arrive within {eta}. Orders outside Jordan are arranged on WhatsApp, with shipping quoted before you pay. Delivery times are a guide, not a guarantee."
+          ]
+        },
+        {
+          "title": "Exchanges",
+          "body": [
+            "You can exchange an unworn item in its original condition for a different size within 24 hours of delivery. We don’t offer refunds. The Delivery and exchanges page has the details."
+          ]
+        },
+        {
+          "title": "Products",
+          "body": [
+            "We show colours as accurately as we can, but screens differ, so the colour you receive may look slightly different."
+          ]
+        },
+        {
+          "title": "Contact",
+          "body": [
+            "Questions about an order? Message us on WhatsApp at {whatsapp} or email {email}."
+          ]
+        }
+      ]
+    }
+  },
+  "error": {
+    "title": "Something went wrong on our side.",
+    "body": "Your bag is safe. Try again, and if it keeps happening, message us on WhatsApp.",
+    "retry": "Try again",
+    "contact": "Message us on WhatsApp",
+    "home": "Go to the homepage",
+    "whatsapp": "Hi Humongous! A page on your site showed an error. {ref}"
+  }
+}
