@@ -2,7 +2,7 @@
 
 import { headers } from "next/headers";
 import { z } from "zod";
-import { getDb } from "@/lib/db";
+import { getDb, previewMode } from "@/lib/db";
 import { escHtml as esc, sendOwnerEmail } from "@/lib/email";
 import { rateLimit } from "@/lib/orders/rate-limit";
 import { formatJordanMobile } from "@/lib/orders/phone";
@@ -13,7 +13,7 @@ import { site } from "@/lib/site";
 export type ContactState = {
   status: "idle" | "sent" | "error";
   fieldErrors?: Partial<Record<"name" | "contact" | "message", string>>;
-  formError?: "rateLimited" | "generic";
+  formError?: "rateLimited" | "generic" | "preview";
   values?: { name?: string; contact?: string; message?: string };
 };
 
@@ -45,6 +45,8 @@ export async function sendContactMessage(_prev: ContactState, form: FormData): P
   const h = await headers();
   const ip = (h.get("x-forwarded-for") ?? "").split(",")[0]?.trim() || h.get("x-real-ip") || "unknown";
   if (!rateLimit(`contact:${ip}`, 5, 10 * 60_000)) return { status: "error", formError: "rateLimited", values };
+
+  if (previewMode()) return { status: "error", formError: "preview", values };
 
   const { name, message } = parsed.data;
   const contact = parseContact(parsed.data.contact)!;

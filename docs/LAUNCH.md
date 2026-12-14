@@ -27,6 +27,13 @@ Commands run from the project folder; Node 20.6 or newer.
 
 ## 2. Vercel (hosting)
 
+**Before Supabase exists: browse-only preview.** Add one environment variable on Vercel,
+`PREVIEW_WITHOUT_DATABASE` = `1` (plus `NEXT_PUBLIC_SITE_URL`), and deploy. The shop, product
+pages, photos, size guide and policies all work, from a fresh copy of the starting data in each server.
+Nothing can be saved: checkout and the contact form say ordering opens soon and point to WhatsApp,
+and the admin can't sign in. When Supabase is ready, add its variables, **delete**
+`PREVIEW_WITHOUT_DATABASE`, and redeploy.
+
 1. Put the project in a private GitHub repository: step by step in `docs/GITHUB.md` (`.env.local` and `.data/` are git-ignored; keep it that way).
 2. vercel.com → Add New → Project → import the repository. Framework: Next.js; no other settings.
 3. Project → Settings → Environment Variables: add every variable from `.env.local`, for Production

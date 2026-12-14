@@ -40,6 +40,6 @@ Placeholders are in use until each is answered. Nothing below has been decided s
 
 ## Added after phase 8
 
-- **Photos on the live site**: the muscle tank photos are in the local database only. After launch, upload the files in `brand-assets/product-photos/muscle-tank/` in Admin → Products → Muscle tank (per colour: front, back, print), with the descriptions shown in the local admin. When the higher-resolution close-ups arrive, they replace the `*-print.webp` files.
+- **Photos on the live site**: shipped with the site since 2026-12-14 (`public/products/muscle-tank/`, migration 0010), so the live shop has them from the first deploy. Nothing to upload by hand.
 - **Swatch colours** now come from the photos (migration `0006_sampled_swatches.sql`): sage #A6BAA0, black #1F1F21, light gray #C9C6C4, dark gray #545052. Re-sample if the final photos are lit differently.
 - **Worldwide shipping (2026-12-10)**: the site now says "worldwide shipping". Checkout stays for Jordan (governorate, cash on delivery or CliQ); shoppers abroad send their bag on WhatsApp from checkout or the bag, and the owner quotes shipping and payment by message. Product data for Google still lists Jordan delivery only, since that's what can be ordered online. If international orders grow, a full international checkout (countries, shipping rates, card payment) is the next step.

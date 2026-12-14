@@ -11,6 +11,9 @@ export type { Db } from "./types";
  * - Development: PGlite (real Postgres compiled to WASM) in .data/pglite, built from the same
  *   migrations, so local behaviour matches production. Delete .data/ to reset it.
  * - During `next build` without DATABASE_URL each worker uses a throwaway in-memory copy.
+ * - Temporary preview (PREVIEW_WITHOUT_DATABASE=1 on Vercel, no DATABASE_URL): each server
+ *   instance builds the same throwaway in-memory copy from the migrations, so the shop can be
+ *   browsed before Supabase exists. Nothing is saved: orders and messages are refused (previewMode).
  */
 const g = globalThis as unknown as { __humDb?: Promise<Db> };
 
@@ -38,11 +41,13 @@ export function getDb(): Promise<Db> {
   if (url) {
     g.__humDb = postgresDb(url);
   } else {
-    if (process.env.VERCEL) {
-      throw new Error("DATABASE_URL is not set. Connect Supabase first (see docs/SUPABASE.md).");
+    if (process.env.VERCEL && !previewMode()) {
+      throw new Error(
+        "DATABASE_URL is not set. Connect Supabase first (see docs/SUPABASE.md), or set PREVIEW_WITHOUT_DATABASE=1 for a browse-only preview.",
+      );
     }
     const building = process.env.NEXT_PHASE === "phase-production-build";
-    const dir = building ? undefined : path.join(process.cwd(), ".data", "pglite");
+    const dir = building || previewMode() ? undefined : path.join(process.cwd(), ".data", "pglite");
     if (dir) mkdirSync(dir, { recursive: true });
     g.__humDb = import("./pglite").then((m) => m.createPgliteDb(dir)).then((r) => r.db);
   }
@@ -51,3 +56,6 @@ export function getDb(): Promise<Db> {
 }
 
 export const usingLocalDb = () => !process.env.DATABASE_URL;
+
+/** Browse-only preview on Vercel before Supabase is connected: nothing can be saved. */
+export const previewMode = () => !process.env.DATABASE_URL && !!process.env.VERCEL && process.env.PREVIEW_WITHOUT_DATABASE === "1";

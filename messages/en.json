@@ -264,7 +264,8 @@
       "rateLimited": "Too many attempts. Wait a few minutes, or order on WhatsApp.",
       "generic": "We couldn’t place your order. Try again, or order on WhatsApp.",
       "summary": "Check the highlighted fields.",
-      "notEnough": "Only {count} left of {item}. We updated your bag; review it and place your order again."
+      "notEnough": "Only {count} left of {item}. We updated your bag; review it and place your order again.",
+      "preview": "Online ordering opens soon. To order now, open your bag and send it to us on WhatsApp."
     },
     "cliqStep1": "Open your bank app and choose CliQ.",
     "cliqStep2": "Send {total} to the alias {alias}.",
@@ -684,7 +685,8 @@
         "message": "Write a short message so we know how to help.",
         "messageLong": "Keep your message under 2000 characters.",
         "rateLimited": "Too many messages from this connection. Try again in a few minutes, or message us on WhatsApp.",
-        "generic": "Your message didn’t send. Try again, or message us on WhatsApp."
+        "generic": "Your message didn’t send. Try again, or message us on WhatsApp.",
+        "preview": "Messages from this form open soon. For now, message us on WhatsApp."
       }
     },
     "faqTitle": "Questions",

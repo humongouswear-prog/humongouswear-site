@@ -1,5 +1,6 @@
 "use server";
 
+import { previewMode } from "@/lib/db";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { getAllProducts } from "@/lib/data/catalog";
@@ -81,6 +82,7 @@ export async function placeOrder(prev: CheckoutState, form: FormData): Promise<C
 }
 
 async function placeOrderInner(form: FormData): Promise<CheckoutState> {
+  if (previewMode()) return { status: "error", formError: { key: "preview" } };
   // Honeypot: real shoppers never see or fill this field.
   if (String(form.get("company") ?? "").trim()) return { status: "error", formError: { key: "generic" } };
 

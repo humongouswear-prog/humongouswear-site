@@ -11,6 +11,8 @@ const nextConfig: NextConfig = {
   },
   // Loaded from node_modules at runtime (WASM / native sockets), not bundled.
   serverExternalPackages: ["@electric-sql/pglite", "postgres", "harfbuzzjs"],
+  // The temporary preview (no DATABASE_URL) builds its database from these files at runtime.
+  outputFileTracingIncludes: { "/*": ["./supabase/migrations/*.sql"] },
   // Tailwind CSS is small: inlining it removes the one render-blocking request on first visits.
   poweredByHeader: false,
   async headers() {
