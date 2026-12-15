@@ -17,9 +17,17 @@ export type { Db } from "./types";
  */
 const g = globalThis as unknown as { __humDb?: Promise<Db> };
 
+const building = () => process.env.NEXT_PHASE === "phase-production-build";
+
+/** How long one read may take during `next build` before it is tried again on a new connection. */
+const BUILD_READ_TIMEOUT_MS = 10_000;
+
 function postgresDb(url: string): Promise<Db> {
   return import("postgres").then(({ default: postgres }) => {
-    const sql = postgres(url, { prepare: false, max: 5, idle_timeout: 20 });
+    // max_pipeline 1: one query at a time per connection. Supabase's transaction pooler can lose
+    // the replies to queries sent down a busy connection, which left pages waiting forever.
+    const connect = () => postgres(url, { prepare: false, max: building() ? 2 : 5, max_pipeline: 1, idle_timeout: 20 });
+    let sql = connect();
     type Runner = { unsafe: (q: string, p?: never[]) => Promise<unknown> };
     const wrap = (s: Runner, inTx: boolean): Db => ({
       kind: "postgres",
@@ -31,7 +39,29 @@ function postgresDb(url: string): Promise<Db> {
         return (await sql.begin((t) => fn(wrap(t as unknown as Runner, true)))) as T;
       },
     });
-    return wrap(sql, false);
+    const db = wrap(sql, false);
+    if (!building()) return db;
+
+    // The build only reads, so a stalled query is safe to repeat. Never done for live traffic,
+    // where a repeated statement could place an order twice.
+    return {
+      ...db,
+      async query<T>(text: string, params: Params = []) {
+        for (let attempt = 1; ; attempt++) {
+          const client = sql;
+          let timer: ReturnType<typeof setTimeout> | undefined;
+          const stalled = new Promise<"stalled">((resolve) => {
+            timer = setTimeout(() => resolve("stalled"), BUILD_READ_TIMEOUT_MS);
+          });
+          const read = wrap(client, false).query<T>(text, params);
+          read.catch(() => {}); // a late failure of an abandoned read is not an error
+          const result = await Promise.race([read, stalled]).finally(() => clearTimeout(timer));
+          if (result !== "stalled") return result;
+          if (attempt === 3) throw new Error("The database did not answer during the build. Check that DATABASE_URL is the Supabase transaction pooler URL (port 6543).");
+          if (sql === client) sql = connect();
+        }
+      },
+    };
   });
 }
 
@@ -46,8 +76,7 @@ export function getDb(): Promise<Db> {
         "DATABASE_URL is not set. Connect Supabase first (see docs/SUPABASE.md), or set PREVIEW_WITHOUT_DATABASE=1 for a browse-only preview.",
       );
     }
-    const building = process.env.NEXT_PHASE === "phase-production-build";
-    const dir = building || previewMode() ? undefined : path.join(process.cwd(), ".data", "pglite");
+    const dir = building() || previewMode() ? undefined : path.join(process.cwd(), ".data", "pglite");
     if (dir) mkdirSync(dir, { recursive: true });
     g.__humDb = import("./pglite").then((m) => m.createPgliteDb(dir)).then((r) => r.db);
   }
