@@ -65,6 +65,27 @@ function postgresDb(url: string): Promise<Db> {
   });
 }
 
+/**
+ * Every page reads the same settings, menu and products. During `next build` each distinct read
+ * runs once per worker and is shared by all routes and both languages, instead of once per page.
+ */
+function readOncePerBuild(db: Db): Db {
+  const reads = new Map<string, Promise<unknown[]>>();
+  return {
+    ...db,
+    query<T>(text: string, params: Params = []) {
+      const key = JSON.stringify([text, params]);
+      let read = reads.get(key);
+      if (!read) {
+        read = db.query(text, params);
+        reads.set(key, read);
+        read.catch(() => reads.delete(key)); // let Next.js's own retry ask again
+      }
+      return read.then((rows) => structuredClone(rows)) as Promise<T[]>;
+    },
+  };
+}
+
 export function getDb(): Promise<Db> {
   if (g.__humDb) return g.__humDb;
   const url = process.env.DATABASE_URL;
@@ -80,6 +101,7 @@ export function getDb(): Promise<Db> {
     if (dir) mkdirSync(dir, { recursive: true });
     g.__humDb = import("./pglite").then((m) => m.createPgliteDb(dir)).then((r) => r.db);
   }
+  if (building()) g.__humDb = g.__humDb.then(readOncePerBuild);
   g.__humDb.catch(() => (g.__humDb = undefined));
   return g.__humDb;
 }
