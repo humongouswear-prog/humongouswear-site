@@ -22,7 +22,8 @@ Uploaded images go to `.data/uploads`.
    `0004_storage.sql` (the public `product-images` and private `cliq-proofs` buckets) and
    `0005_back_print.sql` (the words printed on the back of each colour), `0006_sampled_swatches.sql` and
    `0007_opening_stock.sql` (the owner's opening stock), `0008_copy_reviews.sql` (Admin → Wording review) and
-   `0009_amman_delivery_fee.sql` (2 JOD delivery in Amman, 3 JOD elsewhere). Or run `npm run db:migrate`,
+   `0009_amman_delivery_fee.sql` (2 JOD delivery in Amman, 3 JOD elsewhere),
+   `0010_product_photos.sql` (the product photos) and `0011_tank_fabric_and_fit.sql` (fabric and fit text). Or run `npm run db:migrate`,
    which does all of them in order (see docs/LAUNCH.md).
 3. Copy `.env.example` to `.env.local` (and to Vercel's environment variables) and fill in:
    - `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`
