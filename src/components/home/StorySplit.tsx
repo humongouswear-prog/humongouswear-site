@@ -12,7 +12,7 @@ export async function StorySplit({ locale }: { locale: Locale }) {
     <section aria-labelledby="story-title" className="site pt-[clamp(80px,10vw,160px)]">
       <div className="grid-12 gap-y-10">
         <PhotoFrame
-          src={img?.url}
+          src="/black%20dash%20tank%20dash%20model.PNG
           alt={img?.alt[locale] ?? ""}
           placeholder={t("photoPlaceholder")}
           className="col-span-12 aspect-[4/5] md:col-span-7 md:aspect-[5/6]"
