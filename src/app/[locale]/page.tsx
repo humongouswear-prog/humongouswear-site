@@ -21,7 +21,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   setRequestLocale(locale);
   return (
     <div>
-      <Hero locale={locale} />
+      <Hero />
       <FirstDrop locale={locale} />
       <StorySplit locale={locale} />
       <InstagramBand />

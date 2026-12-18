@@ -269,6 +269,12 @@ html[data-intro="play"] .hero-after {
   animation: intro-fade 520ms ease-out 680ms both;
 }
 
+/* On the purple hero banner the usual purple hover would vanish: invert instead. */
+.hero-banner .btn-primary:hover {
+  background: var(--paper);
+  color: var(--ink);
+}
+
 /* Colour change cross-fades the gallery (200ms). */
 @keyframes fade-200 {
   from {
