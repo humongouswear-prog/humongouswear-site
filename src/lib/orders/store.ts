@@ -45,7 +45,7 @@ export async function placeOrderInDb(p: PlaceOrderPayload, db?: Db): Promise<Pla
   db ??= await getDb();
   try {
     const rows = await db.query<{ r: { id: string; public_id: string; number: number } }>(
-      "select place_order($1::jsonb, $2::jsonb) as r",
+      "select place_order($1::text::jsonb, $2::text::jsonb) as r",
       [
         JSON.stringify({
           payment_method: p.payment,
