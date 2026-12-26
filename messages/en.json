@@ -1,12 +1,12 @@
 {
   "meta": {
     "siteName": "Humongous",
-    "defaultTitle": "Humongous | Workout wear made in Jordan",
-    "description": "Workout wear made in Jordan. Small steps, bigger goals. Worldwide shipping, with cash on delivery or CliQ in Jordan."
+    "defaultTitle": "Humongous | Workout wear brand based in Jordan",
+    "description": "Workout wear brand based in Jordan. Small steps, bigger goals. Worldwide shipping, with cash on delivery or CliQ in Jordan."
   },
   "brand": {
     "slogan": "Small steps, bigger goals.",
-    "madeIn": "Made in Jordan",
+    "madeIn": "Based in Jordan",
     "logoLabel": "Humongous, home"
   },
   "a11y": {
@@ -77,8 +77,8 @@
     },
     "story": {
       "title": "Most of the work is unseen.",
-      "body": "Humongous started with a simple idea: big goals are built from small, repeated steps. Like the hippo that shows only its eyes above the water, most of the work happens where no one sees it. We make workout wear in Jordan for people who keep showing up.",
-      "madeIn": "Cut and sewn in Jordan.",
+      "body": "Humongous started with a simple idea: big goals are built from small, repeated steps. Like the hippo that shows only its eyes above the water, most of the work happens where no one sees it. We are based in Jordan, and our workout wear is for people who keep showing up.",
+      "madeIn": "Our muscle tank is cut and sewn in Jordan.",
       "cta": "Read our story",
       "photoPlaceholder": "Placeholder: lifestyle photo, training in the tank"
     },
@@ -145,7 +145,7 @@
   },
   "shop": {
     "title": "Shop",
-    "metaDescription": "Workout wear made in Jordan. Worldwide shipping, with cash on delivery or CliQ in Jordan.",
+    "metaDescription": "Workout wear brand based in Jordan. Worldwide shipping, with cash on delivery or CliQ in Jordan.",
     "all": "All",
     "filters": "Filters",
     "colour": "Colour",
@@ -641,9 +641,9 @@
   },
   "about": {
     "metaTitle": "About",
-    "metaDescription": "Humongous makes workout wear in Jordan for people who keep showing up. Small steps, bigger goals.",
+    "metaDescription": "Humongous is a workout wear brand based in Jordan, for people who keep showing up. Small steps, bigger goals.",
     "title": "Built for the days you show up anyway.",
-    "story": "Humongous started with a simple idea: big goals are built from small, repeated steps. Like the hippo that shows only its eyes above the water, most of the work is unseen. We make workout wear in Jordan for people who keep showing up.",
+    "story": "Humongous started with a simple idea: big goals are built from small, repeated steps. Like the hippo that shows only its eyes above the water, most of the work is unseen. We are based in Jordan, and our workout wear is for people who keep showing up.",
     "photoPlaceholder": "Placeholder: the people behind Humongous, or training in the tank",
     "hippoTitle": "Why a hippo",
     "hippoBody": "Humongous is more than a name, it is a mindset. Inspired by the hippo: strong, grounded, and calm in its power. Whatever stands in your way, you are bigger than the obstacle. Small steps, bigger goals.",
@@ -656,8 +656,8 @@
         "body": "Cuts that move with you, so you think about the next set and not your shirt."
       },
       "jordan": {
-        "title": "Made in Jordan",
-        "body": "Every piece is cut and sewn in Jordan, and shipped worldwide."
+        "title": "Based in Jordan",
+        "body": "We are based in Jordan and ship worldwide. Pieces made here say so on their product page."
       },
       "honest": {
         "title": "Straight answers",
