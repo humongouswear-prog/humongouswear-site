@@ -30,6 +30,7 @@ export function mapProduct(r: Row): Product {
     priceJod: Number(r.price_jod),
     compareAtJod: r.compare_at_jod == null ? null : Number(r.compare_at_jod),
     isFeatured: Boolean(r.is_featured),
+    madeInJordan: r.made_in_jordan !== false,
     sort: Number(r.sort ?? 0),
     seoTitle: r.seo_title_en ? l10n(r, "seo_title") : null,
     seoDescription: r.seo_description_en ? l10n(r, "seo_description") : null,

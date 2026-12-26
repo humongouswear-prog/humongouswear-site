@@ -1,6 +1,7 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { SIZE_ORDER } from "@/lib/data/types";
 import { redirect } from "next/navigation";
 import { cookies } from "next/headers";
 import { z } from "zod";
@@ -180,6 +181,7 @@ const productInput = z.object({
   sort: z.coerce.number().int().min(-999).max(9999).default(0),
   isActive: z.string().optional(),
   isFeatured: z.string().optional(),
+  madeInJordan: z.string().optional(),
 });
 
 export async function saveProduct(_: ActionState, form: FormData): Promise<ActionState> {
@@ -193,9 +195,10 @@ export async function saveProduct(_: ActionState, form: FormData): Promise<Actio
     p.slug, p.categoryId, p.sizeGuideId || null, p.nameEn, p.nameAr, p.descriptionEn, p.descriptionAr, p.detailsEn, p.detailsAr,
     p.fitEn, p.fitAr, p.careEn, p.careAr, p.seoTitleEn || null, p.seoTitleAr || null, p.seoDescriptionEn || null,
     p.seoDescriptionAr || null, p.priceJod, p.compareAtJod === "" ? null : p.compareAtJod, p.sort, Boolean(p.isActive), Boolean(p.isFeatured),
+    Boolean(p.madeInJordan),
   ];
   const cols =
-    "slug, category_id, size_guide_id, name_en, name_ar, description_en, description_ar, details_en, details_ar, fit_en, fit_ar, care_en, care_ar, seo_title_en, seo_title_ar, seo_description_en, seo_description_ar, price_jod, compare_at_jod, sort, is_active, is_featured";
+    "slug, category_id, size_guide_id, name_en, name_ar, description_en, description_ar, details_en, details_ar, fit_en, fit_ar, care_en, care_ar, seo_title_en, seo_title_ar, seo_description_en, seo_description_ar, price_jod, compare_at_jod, sort, is_active, is_featured, made_in_jordan";
   let newId: string | null = null;
   try {
     if (id) {
@@ -259,7 +262,7 @@ const colourInput = z.object({
   sort: z.coerce.number().int().min(0).max(999).default(0),
 });
 
-/** Creates or updates a colour. New colours get S/M/L variants with stock 0. */
+/** Creates or updates a colour. New colours get a stock 0 variant for each size in the product's size guide, else S/M/L. */
 export async function saveColour(_: ActionState, form: FormData): Promise<ActionState> {
   await requireAdmin();
   const parsed = colourInput.safeParse(Object.fromEntries(form));
@@ -284,7 +287,12 @@ export async function saveColour(_: ActionState, form: FormData): Promise<Action
       [c.productId, slug, c.nameEn, c.nameAr, c.hex.toUpperCase(), c.sort, c.backPrint],
     );
     const prefix = await skuPrefix(q, c.productId);
-    for (const size of ["S", "M", "L"]) {
+    const [guide] = await q.query<{ rows: { size: string }[] }>(
+      "select g.rows from products p join size_guides g on g.id = p.size_guide_id where p.id = $1",
+      [c.productId],
+    );
+    const guideSizes = SIZE_ORDER.filter((s) => guide?.rows.some((r) => r.size === s));
+    for (const size of guideSizes.length ? guideSizes : ["S", "M", "L"]) {
       let sku = `${prefix}-${slug.toUpperCase()}-${size}`;
       const clash = await q.query("select 1 from variants where sku = $1", [sku]);
       if (clash.length) sku = `${sku}-${row!.id.slice(0, 4).toUpperCase()}`;

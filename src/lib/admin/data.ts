@@ -187,6 +187,7 @@ export async function getProductAdmin(id: string) {
       compareAtJod: p.compare_at_jod == null ? null : Number(p.compare_at_jod),
       isActive: Boolean(p.is_active),
       isFeatured: Boolean(p.is_featured),
+      madeInJordan: p.made_in_jordan !== false,
       sort: Number(p.sort),
     },
     colours: colours.map(

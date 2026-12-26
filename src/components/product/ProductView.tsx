@@ -23,6 +23,7 @@ export type ProductViewData = {
   variants: { id: string; color: string; size: Size; stock: number }[];
   sizes: Size[];
   sizeGuide: SizeGuide | null;
+  madeInJordan: boolean;
   initialColor: string;
 };
 
@@ -383,7 +384,7 @@ export function ProductView({ data }: { data: ProductViewData }) {
             </details>
           ))}
         </div>
-        <p className="mt-6 text-meta text-stone">{t("madeIn")}</p>
+        {data.madeInJordan && <p className="mt-6 text-meta text-stone">{t("madeIn")}</p>}
       </div>
 
       <Drawer open={guideOpen} onClose={() => setGuideOpen(false)} label={t("sizeGuide")} closeLabel={tNav("close")}>

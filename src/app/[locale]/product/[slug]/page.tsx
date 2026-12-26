@@ -78,6 +78,7 @@ export default async function ProductPage(props: Props) {
     variants: product.variants.map(({ id, color, size, stock }) => ({ id, color, size, stock })),
     sizes: sizesFor(product),
     sizeGuide: product.sizeGuide,
+    madeInJordan: product.madeInJordan,
     initialColor: color.slug,
   };
 
@@ -107,7 +108,7 @@ export default async function ProductPage(props: Props) {
     url,
     brand: { "@type": "Brand", name: "Humongous" },
     ...(category ? { category: category.name[locale] } : {}),
-    countryOfOrigin: "JO",
+    ...(product.madeInJordan ? { countryOfOrigin: "JO" } : {}),
     image: photos.length ? photos : [`${url}/opengraph-image`],
     offers: product.variants.map((v) => {
       const c = product.colors.find((x) => x.slug === v.color);

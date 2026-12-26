@@ -18,7 +18,15 @@ export type ProductColor = {
 
 export type Variant = { id: string; sku: string; color: string; size: Size; stock: number };
 
-export type SizeGuideRow = { size: Size; chest: number | null; length: number | null; shoulder: number | null };
+/** Flat pieces use chest/shoulder; fitted pieces use bust/bottom, measured all the way around. */
+export type SizeGuideRow = {
+  size: Size;
+  length: number | null;
+  chest?: number | null;
+  shoulder?: number | null;
+  bust?: number | null;
+  bottom?: number | null;
+};
 export type SizeGuide = { name: string; unit: "cm"; rows: SizeGuideRow[]; fitNote: L10n };
 
 export type Product = {
@@ -33,6 +41,7 @@ export type Product = {
   priceJod: number;
   compareAtJod: number | null;
   isFeatured: boolean;
+  madeInJordan: boolean; // false hides the origin line on this product only
   sort: number;
   seoTitle: L10n | null;
   seoDescription: L10n | null;

@@ -77,6 +77,7 @@ export function ProductForm({
           <div className="flex flex-wrap gap-x-8">
             <Toggle name="isActive" label={t("isActive")} defaultChecked={product ? product.isActive : false} />
             <Toggle name="isFeatured" label={t("isFeatured")} defaultChecked={product?.isFeatured} />
+            <Toggle name="madeInJordan" label={t("madeInJordan")} defaultChecked={product ? product.madeInJordan : true} />
           </div>
         </section>
 
