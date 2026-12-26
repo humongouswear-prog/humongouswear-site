@@ -318,7 +318,12 @@
     "login": {
       "title": "Sign in",
       "body": "Enter your admin email and we’ll send you a sign-in link.",
-      "notSetUp": "Admin sign-in isn’t set up yet. Add the Supabase URL and public key to the site’s settings on Vercel, then redeploy.",
+      "notSetUp": "Admin sign-in isn’t set up yet. Fix this in the site’s Production settings on Vercel, then redeploy:",
+      "problems": {
+        "url": "The Supabase project URL is missing or isn’t a web address. Add it as NEXT_PUBLIC_SUPABASE_URL.",
+        "publicKey": "The Supabase publishable key is missing. Add it as NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY.",
+        "secretAsPublic": "The secret key is in the setting for the publishable key. Swap in the publishable key, then replace the secret key in Supabase."
+      },
       "email": "Email",
       "send": "Send sign-in link",
       "sending": "Sending…",

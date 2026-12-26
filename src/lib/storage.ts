@@ -2,6 +2,7 @@ import "server-only";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { createClient } from "@supabase/supabase-js";
+import { supabaseEnv } from "@/lib/supabase-env";
 
 /**
  * File uploads.
@@ -10,9 +11,8 @@ import { createClient } from "@supabase/supabase-js";
  */
 export type Bucket = "product-images" | "cliq-proofs";
 
-const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
-const supabase = url && serviceKey ? createClient(url, serviceKey, { auth: { persistSession: false } }) : null;
+const { url, secretKey } = supabaseEnv;
+const supabase = url && secretKey ? createClient(url, secretKey, { auth: { persistSession: false } }) : null;
 export const LOCAL_UPLOADS = path.join(process.cwd(), ".data", "uploads");
 
 const EXT: Record<string, string> = { "image/png": "png", "image/jpeg": "jpg", "image/webp": "webp", "image/heic": "heic", "image/avif": "avif" };

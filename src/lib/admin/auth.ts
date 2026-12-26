@@ -6,22 +6,22 @@ import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { createServerClient } from "@supabase/ssr";
 import { getDb } from "@/lib/db";
+import { supabaseEnv } from "@/lib/supabase-env";
 
 /**
  * Admin access (brief §9): Supabase magic link, and only emails in the `admins` table get in.
  * On a developer machine without Supabase there is a local sign-in instead, which is switched
  * off whenever Supabase is configured or the site runs on Vercel.
  */
-const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const anon = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
-export const supabaseAuth = Boolean(url && anon);
+const { url, publicKey } = supabaseEnv;
+export const supabaseAuth = Boolean(url && publicKey);
 export const devSignInAllowed = !supabaseAuth && !process.env.VERCEL && process.env.NODE_ENV !== "production";
 
 const DEV_COOKIE = "hum_dev_admin";
 
 export async function supabaseServer() {
   const store = await cookies();
-  return createServerClient(url!, anon!, {
+  return createServerClient(url, publicKey, {
     cookies: {
       getAll: () => store.getAll(),
       setAll(list) {

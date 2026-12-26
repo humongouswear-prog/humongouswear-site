@@ -28,7 +28,8 @@ Uploaded images go to `.data/uploads`.
    which does all of them in order (see docs/LAUNCH.md).
 3. Copy `.env.example` to `.env.local` (and to Vercel's environment variables) and fill in:
    - `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`
-     (Project settings → API).
+     (Project settings → API). The newer names also work: `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` for the
+     publishable key and `SUPABASE_SECRET_KEY` for the secret key.
    - `DATABASE_URL`: Project settings → Database → Connection string → **Transaction pooler** (port 6543),
      with your database password filled in. The site reads and writes through this.
 4. Magic-link sign-in: Authentication → URL configuration. Set the Site URL to the live domain and add

@@ -5,6 +5,7 @@ import { LoginForm } from "@/components/admin/LoginForm";
 import { LanguageToggle } from "@/components/admin/AdminNav";
 import { devSignIn } from "@/lib/admin/actions";
 import { devSignInAllowed, firstAdminEmail, getAdminEmail, supabaseAuth } from "@/lib/admin/auth";
+import { supabaseEnv } from "@/lib/supabase-env";
 
 export const metadata = { title: "Sign in" };
 
@@ -31,7 +32,16 @@ export default async function LoginPage({ searchParams }: PageProps<"/admin/logi
       )}
 
       {/* Without Supabase's address and public key there is no way to sign in: say so instead of a blank page. */}
-      {!supabaseAuth && !devSignInAllowed && <p className="mt-4 bg-mist px-4 py-3" role="status">{t("notSetUp")}</p>}
+      {!supabaseAuth && !devSignInAllowed && (
+        <div className="mt-4 bg-mist px-4 py-3" role="status">
+          <p>{t("notSetUp")}</p>
+          <ul className="mt-3 list-disc space-y-2 ps-5 text-meta">
+            {supabaseEnv.problems.map((p) => (
+              <li key={p}>{t(`problems.${p}`)}</li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       {devSignInAllowed && (
         <section className="mt-8 border-s-[3px] border-hippo ps-5">

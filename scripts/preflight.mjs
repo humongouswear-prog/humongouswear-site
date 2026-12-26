@@ -33,9 +33,9 @@ if (!dbUrl) fail("DATABASE_URL is empty. Without it the live site refuses to sta
 else if (!/:6543\//.test(dbUrl)) warn("DATABASE_URL is not the transaction pooler (port 6543). On Vercel, use the pooler URL.");
 else ok("DATABASE_URL uses the transaction pooler");
 
-const sbUrl = env.NEXT_PUBLIC_SUPABASE_URL ?? "";
-const anon = env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
-const service = env.SUPABASE_SERVICE_ROLE_KEY ?? "";
+const sbUrl = env.NEXT_PUBLIC_SUPABASE_URL || env.SUPABASE_URL || "";
+const anon = env.NEXT_PUBLIC_SUPABASE_ANON_KEY || env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_DEFAULT_KEY || env.SUPABASE_ANON_KEY || env.SUPABASE_PUBLISHABLE_KEY || "";
+const service = env.SUPABASE_SERVICE_ROLE_KEY || env.SUPABASE_SECRET_KEY || "";
 if (!sbUrl || !anon || !service) {
   fail("Supabase URL and keys are incomplete. Admin sign-in and image uploads need all three.");
 } else if (!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(sbUrl)) {
