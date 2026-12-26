@@ -30,6 +30,9 @@ export default async function LoginPage({ searchParams }: PageProps<"/admin/logi
         </>
       )}
 
+      {/* Without Supabase's address and public key there is no way to sign in: say so instead of a blank page. */}
+      {!supabaseAuth && !devSignInAllowed && <p className="mt-4 bg-mist px-4 py-3" role="status">{t("notSetUp")}</p>}
+
       {devSignInAllowed && (
         <section className="mt-8 border-s-[3px] border-hippo ps-5">
           <h2 className="font-medium">{t("devTitle")}</h2>

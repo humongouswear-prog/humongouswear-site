@@ -318,6 +318,7 @@
     "login": {
       "title": "Sign in",
       "body": "Enter your admin email and we’ll send you a sign-in link.",
+      "notSetUp": "Admin sign-in isn’t set up yet. Add the Supabase URL and public key to the site’s settings on Vercel, then redeploy.",
       "email": "Email",
       "send": "Send sign-in link",
       "sending": "Sending…",
