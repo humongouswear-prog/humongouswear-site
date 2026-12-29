@@ -4,6 +4,7 @@ import { pageMeta } from "@/lib/seo";
 import type { Locale } from "@/i18n/routing";
 import { Hero } from "@/components/home/Hero";
 import { FirstDrop } from "@/components/home/FirstDrop";
+import { SecondDrop } from "@/components/home/SecondDrop";
 import { StorySplit } from "@/components/home/StorySplit";
 import { InstagramBand } from "@/components/home/InstagramBand";
 import { OrderingBand } from "@/components/home/OrderingBand";
@@ -23,6 +24,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
     <div>
       <Hero />
       <FirstDrop locale={locale} />
+      <SecondDrop locale={locale} />
       <StorySplit locale={locale} />
       <InstagramBand />
       <OrderingBand />

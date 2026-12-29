@@ -75,6 +75,10 @@
       "title": "The first drop: the muscle tank",
       "body": "One cut, four colours. Drop armholes, crew neck, and a fabric that moves with you."
     },
+    "secondDrop": {
+      "title": "The second drop: the cutout sports bra",
+      "body": "One cut, three colours. Round neck, close fit, and a diagonal cutout across the back."
+    },
     "story": {
       "title": "Most of the work is unseen.",
       "body": "Humongous started with a simple idea: big goals are built from small, repeated steps. Like the hippo that shows only its eyes above the water, most of the work happens where no one sees it. We are based in Jordan, and our workout wear is for people who keep showing up.",
@@ -86,6 +90,7 @@
       "body": "Training days, new drops, and the people wearing them.",
       "follow": "Follow",
       "postLabel": "Open this post on Instagram",
+      "photoLabel": "{photo}. Open Humongous on Instagram",
       "placeholderNote": "Placeholder posts until the owner adds real ones."
     },
     "ordering": {

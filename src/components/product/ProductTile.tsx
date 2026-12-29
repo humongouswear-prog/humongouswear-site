@@ -14,11 +14,14 @@ export async function ProductTile({
   color,
   locale,
   priority,
+  sizes = "(min-width: 768px) 25vw, 50vw",
 }: {
   product: Product;
   color: ProductColor;
   locale: Locale;
   priority?: boolean;
+  /** How wide the photo is shown, so the right file size loads. */
+  sizes?: string;
 }) {
   const t = await getTranslations("product");
   const stock = colorStock(product, color.slug);
@@ -32,7 +35,7 @@ export async function ProductTile({
         alt={first?.alt[locale] ?? ""}
         placeholder={t("photoPlaceholder")}
         className="aspect-[4/5]"
-        sizes="(min-width: 768px) 25vw, 50vw"
+        sizes={sizes}
         priority={priority}
       >
         <TankArt color={color.hex} className="absolute inset-x-[14%] bottom-[8%] h-[78%] w-[72%]" />
@@ -42,7 +45,7 @@ export async function ProductTile({
           src={second.url}
           alt=""
           fill
-          sizes="25vw"
+          sizes={sizes}
           className="hidden object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100 md:block"
         />
       )}
