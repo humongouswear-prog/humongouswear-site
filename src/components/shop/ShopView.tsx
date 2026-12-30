@@ -3,6 +3,7 @@ import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import type { Category, Product, ProductColor, Size } from "@/lib/data/types";
 import { SIZE_ORDER } from "@/lib/data/types";
+import { inCategory } from "@/lib/data/shop-categories";
 import { ProductTile } from "@/components/product/ProductTile";
 
 export type ShopQuery = { color?: string; size?: string; sort?: string };
@@ -20,18 +21,18 @@ type Props = {
 export async function ShopView({ locale, category, categories, products, query }: Props) {
   const t = await getTranslations("shop");
   const sort: Sort = query.sort === "price-asc" || query.sort === "price-desc" ? query.sort : "featured";
-  const inCategory = category ? products.filter((p) => p.category === category.slug) : products;
+  const shelf = category ? products.filter((p) => inCategory(p, category.slug)) : products;
 
   // Options come from what is actually available, so no filter leads to an empty shelf.
   const colorOptions = new Map<string, ProductColor>();
-  inCategory.forEach((p) => p.colors.forEach((c) => colorOptions.has(c.slug) || colorOptions.set(c.slug, c)));
+  shelf.forEach((p) => p.colors.forEach((c) => colorOptions.has(c.slug) || colorOptions.set(c.slug, c)));
   const sizeOptions = SIZE_ORDER.filter((sz) =>
-    inCategory.some((p) => p.variants.some((v) => v.size === sz && v.stock > 0)),
+    shelf.some((p) => p.variants.some((v) => v.size === sz && v.stock > 0)),
   );
   const color = query.color && colorOptions.has(query.color) ? query.color : undefined;
   const size = query.size && sizeOptions.includes(query.size as Size) ? (query.size as Size) : undefined;
 
-  const items = inCategory
+  const items = shelf
     .flatMap((p) => p.colors.map((c) => ({ product: p, color: c })))
     .filter((i) => !color || i.color.slug === color)
     .filter((i) => !size || i.product.variants.some((v) => v.color === i.color.slug && v.size === size && v.stock > 0));

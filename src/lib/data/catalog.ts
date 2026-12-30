@@ -3,6 +3,7 @@ import { cache } from "react";
 import { getDb } from "@/lib/db";
 import type { Category, Product, Size, SizeGuideRow } from "./types";
 import { SIZE_ORDER } from "./types";
+import { withSportsBras } from "./shop-categories";
 
 /**
  * Storefront catalogue reads: active categories, products, colours, images and variants only.
@@ -84,7 +85,8 @@ export const getShopCategories = cache(async (): Promise<Category[]> => {
     select c.* from categories c
     where c.is_active and exists (select 1 from products p where p.category_id = c.id and p.is_active)
     order by c.sort`);
-  return rows.map((c) => ({ slug: c.slug as string, name: l10n(c, "name"), sort: Number(c.sort), isActive: true }));
+  const categories = rows.map((c) => ({ slug: c.slug as string, name: l10n(c, "name"), sort: Number(c.sort), isActive: true }));
+  return withSportsBras(categories, await getAllProducts());
 });
 
 // ───────────── Stock helpers (pure) ─────────────
